@@ -22,7 +22,7 @@ Research student at **IIT Bombay** (Dual Degree, Centre for Machine Intelligence
 
 | Repository | What it is |
 |---|---|
-| [**ddp-research**](https://github.com/anurag-add/ddp-research) | 🎯 Flagship: Dual Degree Project — *AI for Security Planning: A Game-Theoretic Approach* (full thesis, solvers, interactive game-tree tools) |
+| [**ddp-research**](https://github.com/anurag-add/ddp-research) | 🎯 Flagship: Dual Degree Project — *AI for Security Planning: A Game-Theoretic Approach* (full thesis, solvers, interactive game-tree tools) · [project page](https://anurag-add.github.io/ddp-thesis/) |
 | [**ds606-project**](https://github.com/anurag-add/ds606-project) | Robust ML as an imperfect-information EFG — CFR / Double Oracle / Stackelberg LP with minimax certificates |
 | [**ie624-project**](https://github.com/anurag-add/ie624-project) | Detecting hidden backdoors in LLMs on the BackdoorLLM benchmark |
 
